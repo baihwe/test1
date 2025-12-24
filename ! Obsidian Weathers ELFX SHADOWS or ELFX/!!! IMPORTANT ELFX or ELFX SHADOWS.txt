@@ -1,0 +1,6 @@
+Important!!!
+
+You must use ELFXEnhancer for this preset, this applies to both, "ELFX" and the "ELFX SHADOWS".
+
+Place "Obsidian Weathers - Patch - Rudy ENB.esp" after ELFXEnhancer in both cases.
+

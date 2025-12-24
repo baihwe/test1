@@ -1,0 +1,1 @@
+Just copy one of these textures to the enbseries folder (you can do it when alt tabbing the game) and adjust the settings (in the [RAIN] section of the GUI), to suit your taste. Play with the MotionStretch and MotionTransparency.

@@ -1,0 +1,1 @@
+Just copy this ini to the enbseries folder (you can do it when alt tabbing the game).
